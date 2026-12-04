@@ -11,6 +11,7 @@ class A
     }
 };
 
+
 int A::a = 10;
 
 int main()
